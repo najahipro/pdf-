@@ -1,0 +1,21 @@
+{
+  "Index": {
+    "title": "najhi pro - أداة تحويل الملفات",
+    "description": "قم بتحويل ودمج وضغط ملفاتك بسهولة.",
+    "searchPlaceholder": "ابحث عن أداة...",
+    "tools": {
+      "mergePdf": "دمج PDF",
+      "mergePdfDesc": "اجمع عدة ملفات PDF في مستند واحد.",
+      "imageToPdf": "صور إلى PDF",
+      "imageToPdfDesc": "تحويل الصور JPG, PNG إلى ملف PDF.",
+      "wordToPdf": "Word إلى PDF",
+      "wordToPdfDesc": "قم بتحويل ملفات DOC إلى PDF.",
+      "compressPdf": "ضغط PDF",
+      "compressPdfDesc": "قلل حجم ملف PDF مع الحفاظ على الجودة."
+    },
+    "footer": {
+      "privacy": "سياسة الخصوصية",
+      "terms": "شروط الاستخدام"
+    }
+  }
+}

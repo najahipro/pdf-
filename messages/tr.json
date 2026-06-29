@@ -1,0 +1,21 @@
+{
+  "Index": {
+    "title": "najhi pro - Dosya Dönüştürme Aracı",
+    "description": "Dosyalarınızı kolayca dönüştürün, birleştirin ve sıkıştırın.",
+    "searchPlaceholder": "Bir araç ara...",
+    "tools": {
+      "mergePdf": "PDF Birleştir",
+      "mergePdfDesc": "Birden fazla PDF'yi tek bir belgede birleştirin.",
+      "imageToPdf": "Görüntüden PDF'e",
+      "imageToPdfDesc": "JPG, PNG resimlerini PDF dosyasına dönüştürün.",
+      "wordToPdf": "Word'den PDF'e",
+      "wordToPdfDesc": "DOC dosyalarınızı PDF'ye dönüştürün.",
+      "compressPdf": "PDF Sıkıştır",
+      "compressPdfDesc": "Kaliteyi koruyarak PDF dosyanızın boyutunu küçültün."
+    },
+    "footer": {
+      "privacy": "Gizlilik Politikası",
+      "terms": "Kullanım Şartları"
+    }
+  }
+}

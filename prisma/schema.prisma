@@ -1,0 +1,72 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  EMPLOYER
+  SEEKER
+}
+
+enum ApplicationStatus {
+  PENDING
+  REVIEWED
+  REJECTED
+}
+
+model User {
+  id                String   @id @default(uuid())
+  email             String   @unique
+  password          String
+  firstName         String
+  lastName          String
+  role              Role
+  professionalTitle String?  // Optional, tailored for Seekers
+  
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  // Relations
+  jobsPosted        Job[]         @relation("EmployerJobs")
+  applications      Application[]
+}
+
+model Job {
+  id            String   @id @default(uuid())
+  title         String
+  location      String
+  workType      String   // Remote, Hybrid, On-site
+  companyName   String
+  companyLogo   String?
+  salary        String?
+  description   String   @db.Text
+  applyMethod   String   // External URL or Email address
+  
+  employerId    String
+  employer      User     @relation("EmployerJobs", fields: [employerId], references: [id])
+  
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  // Relations
+  applications  Application[]
+}
+
+model Application {
+  id        String   @id @default(uuid())
+  
+  jobId     String
+  job       Job      @relation(fields: [jobId], references: [id])
+  
+  seekerId  String
+  seeker    User     @relation(fields: [seekerId], references: [id])
+  
+  resumeUrl String
+  status    ApplicationStatus @default(PENDING)
+  
+  createdAt DateTime @default(now())
+}

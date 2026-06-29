@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+pdf2docx
+pdfplumber
+pandas
+openpyxl
+python-pptx
+pdf2image
+python-docx
+pypdf
+pymupdf

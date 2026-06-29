@@ -1,0 +1,21 @@
+{
+  "Index": {
+    "title": "najhi pro - Utilitaire de conversion de fichiers",
+    "description": "Convertissez, fusionnez et compressez vos fichiers facilement.",
+    "searchPlaceholder": "Rechercher un outil...",
+    "tools": {
+      "mergePdf": "Fusionner PDF",
+      "mergePdfDesc": "Combinez plusieurs PDF en un seul document.",
+      "imageToPdf": "Image en PDF",
+      "imageToPdfDesc": "Convertissez des images JPG, PNG en un fichier PDF.",
+      "wordToPdf": "Word en PDF",
+      "wordToPdfDesc": "Convertissez vos fichiers DOC en PDF.",
+      "compressPdf": "Compresser PDF",
+      "compressPdfDesc": "Réduisez la taille de votre PDF tout en gardant la qualité."
+    },
+    "footer": {
+      "privacy": "Politique de confidentialité",
+      "terms": "Conditions d'utilisation"
+    }
+  }
+}
